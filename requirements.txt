@@ -1,0 +1,8 @@
+pymupdf
+sentence-transformers
+chromadb
+groq
+fastapi
+uvicorn
+prometheus-client
+python-dotenv
